@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-10-29",
+  "updated": "2026-11-21",
   "defensePreparation": {
     "presenter": "组长",
-    "presenterStatus": "组长确认统一准备",
-    "memberResponsibility": "按本人两份材料理解内容，待助教要求后完成个人书面报告，核对真实贡献和体会",
+    "presenterStatus": "11月29日上午线上，陈云海准备全场主讲和问答；正式时段、顺序与时限待核准",
+    "memberResponsibility": "用本人两份材料起草个人报告，按Canvas模板成稿；帮组长核对所负责段落及追问",
     "aiResponsibility": "润色讲稿、必要时联改PPT、核源并集中制作全场答辩材料，不额外要求成员补交整套说明与问答",
-    "leaderResponsibility": "统一准备全场PPT讲述、试讲和答辩",
-    "nextAction": "成员按README保存本人两份材料，待助教要求后整理报告；组长额外只使用正式PPT与全场讲稿答辩手册"
+    "leaderResponsibility": "确认会议和时限，完成全程计时、媒体播放与问答彩排",
+    "nextAction": "成员按README使用本人两份材料起草；组长用V5-11及全场手册试讲，并核对Canvas通知"
   },
   "submissionProgress": {
     "D": {
@@ -415,7 +415,7 @@
         }
       ]
     },
-    "teacherRequirementsStatus": "组长已询问老师，待助教安排具体要求；个人报告未按未知格式提前定稿",
+    "teacherRequirementsStatus": "老师确认答辩50分含展示和问答，书面报告50分，Canvas已有模板；报告提交细则及答辩时段、时限请核对当前通知",
     "historyPolicy": "原稿和历次输出保留供查证；日常阅读只按README的两份材料入口"
   }
 }
